@@ -450,6 +450,7 @@ LeetCode/
 | [0567-permutation-in-string](https://github.com/tanu0510/LeetCode/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/tanu0510/LeetCode/tree/master/0657-robot-return-to-origin) |
 | [0678-valid-parenthesis-string](https://github.com/tanu0510/LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/tanu0510/LeetCode/tree/master/0796-rotate-string) |
 | [0806-number-of-lines-to-write-string](https://github.com/tanu0510/LeetCode/tree/master/0806-number-of-lines-to-write-string) |
 | [0856-score-of-parentheses](https://github.com/tanu0510/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0859-buddy-strings](https://github.com/tanu0510/LeetCode/tree/master/0859-buddy-strings) |
@@ -961,4 +962,8 @@ LeetCode/
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/tanu0510/LeetCode/tree/master/1201-ugly-number-iii) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/tanu0510/LeetCode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
