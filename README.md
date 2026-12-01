@@ -220,6 +220,7 @@ LeetCode/
 | [0032-longest-valid-parentheses](https://github.com/tanu0510/LeetCode/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/tanu0510/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/tanu0510/LeetCode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/tanu0510/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/tanu0510/LeetCode/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/tanu0510/LeetCode/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/tanu0510/LeetCode/tree/master/0097-interleaving-string) |
@@ -321,6 +322,7 @@ LeetCode/
 | ------- |
 | [0009-palindrome-number](https://github.com/tanu0510/LeetCode/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/tanu0510/LeetCode/tree/master/0029-divide-two-integers) |
+| [0062-unique-paths](https://github.com/tanu0510/LeetCode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/tanu0510/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/tanu0510/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/tanu0510/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
@@ -828,6 +830,7 @@ LeetCode/
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/tanu0510/LeetCode/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/tanu0510/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/tanu0510/LeetCode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/tanu0510/LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
