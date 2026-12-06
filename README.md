@@ -138,6 +138,7 @@ LeetCode/
 | [2029-stone-game-ix](https://github.com/tanu0510/LeetCode/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/tanu0510/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/tanu0510/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/tanu0510/LeetCode/tree/master/2176-count-equal-and-divisible-pairs-in-an-array) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/tanu0510/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/tanu0510/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -397,6 +398,7 @@ LeetCode/
 | [1202-smallest-string-with-swaps](https://github.com/tanu0510/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/tanu0510/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/tanu0510/LeetCode/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/tanu0510/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/tanu0510/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/tanu0510/LeetCode/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -878,6 +880,7 @@ LeetCode/
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tanu0510/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [2076-process-restricted-friend-requests](https://github.com/tanu0510/LeetCode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/tanu0510/LeetCode/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/tanu0510/LeetCode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
@@ -976,4 +979,16 @@ LeetCode/
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/tanu0510/LeetCode/tree/master/0796-rotate-string) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
