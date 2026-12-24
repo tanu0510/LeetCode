@@ -344,6 +344,7 @@ LeetCode/
 | [0070-climbing-stairs](https://github.com/tanu0510/LeetCode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/tanu0510/LeetCode/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/tanu0510/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/tanu0510/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/tanu0510/LeetCode/tree/master/0326-power-of-three) |
 | [0368-largest-divisible-subset](https://github.com/tanu0510/LeetCode/tree/master/0368-largest-divisible-subset) |
 | [0371-sum-of-two-integers](https://github.com/tanu0510/LeetCode/tree/master/0371-sum-of-two-integers) |
@@ -1020,4 +1021,8 @@ LeetCode/
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/tanu0510/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
