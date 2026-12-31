@@ -917,6 +917,7 @@ LeetCode/
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/tanu0510/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1791-find-center-of-star-graph](https://github.com/tanu0510/LeetCode/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/tanu0510/LeetCode/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/tanu0510/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3243-shortest-distance-after-road-addition-queries-i](https://github.com/tanu0510/LeetCode/tree/master/3243-shortest-distance-after-road-addition-queries-i) |
