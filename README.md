@@ -431,6 +431,7 @@ LeetCode/
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/tanu0510/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/tanu0510/LeetCode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/tanu0510/LeetCode/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0278-first-bad-version](https://github.com/tanu0510/LeetCode/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/tanu0510/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0700-search-in-a-binary-search-tree](https://github.com/tanu0510/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0786-k-th-smallest-prime-fraction](https://github.com/tanu0510/LeetCode/tree/master/0786-k-th-smallest-prime-fraction) |
@@ -898,6 +899,7 @@ LeetCode/
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/tanu0510/LeetCode/tree/master/0278-first-bad-version) |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/tanu0510/LeetCode/tree/master/1237-find-positive-integer-solution-for-a-given-equation) |
 ## Enumeration
 |  |
